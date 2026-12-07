@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="一款由六位 AI 大模型 Q 版角色参与的离线跑酷网页游戏。"
+    />
+    <title>模界冲刺</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-card" aria-label="模界冲刺游戏">
+        <header class="topbar">
+          <div class="brand">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="brand-name">模界冲刺</span>
+          </div>
+          <div class="topbar-actions">
+            <button class="text-button" id="change-character-button" type="button" hidden>
+              切换角色
+            </button>
+            <div class="topbar-note">NO INTERNET REQUIRED</div>
+          </div>
+        </header>
+
+        <section class="character-select" id="character-select" aria-labelledby="select-title">
+          <div class="select-heading">
+            <div>
+              <p class="eyebrow">CHOOSE YOUR RUNNER</p>
+              <h1 id="select-title">选择你的角色</h1>
+            </div>
+            <p class="select-description">六位跑者，各有自己的速度与姿态。选定后直接进入荒野。</p>
+          </div>
+
+          <div class="selection-layout">
+            <div class="character-preview">
+              <div class="preview-glow" aria-hidden="true"></div>
+              <div class="preview-lines" aria-hidden="true"></div>
+              <img
+                class="preview-image"
+                id="preview-image"
+                src="assets/characters/whale.png?v=2"
+                alt="deepseek 角色预览"
+              />
+              <div class="preview-caption">
+                <span class="preview-index" id="preview-index">01 / 06</span>
+                <strong id="preview-name">deepseek</strong>
+              </div>
+            </div>
+
+            <div class="picker-panel">
+              <div
+                class="character-grid"
+                id="character-grid"
+                role="radiogroup"
+                aria-label="可选择的六位角色"
+              ></div>
+              <button class="start-button" id="start-character-button" type="button">
+                <span>开始奔跑</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+          <p class="sr-only" id="selection-status" aria-live="polite"></p>
+        </section>
+
+        <div class="game-stage" id="game-stage" hidden>
+          <div class="viewport">
+            <canvas
+              id="game"
+              width="1200"
+              height="400"
+              tabindex="0"
+              aria-label="角色跑酷游戏。按空格或上方向键跳跃，按下方向键下蹲。"
+            ></canvas>
+            <p class="sr-only" id="game-help">
+              按空格或上方向键开始和跳跃，按下方向键下蹲，游戏结束后按空格重新开始。
+            </p>
+          </div>
+
+          <div class="mobile-controls" aria-label="触屏游戏控制">
+            <button class="control-button" id="duck-button" type="button">
+              <span class="control-icon" aria-hidden="true">↓</span>
+              <span>下蹲</span>
+            </button>
+            <button class="control-button control-button-primary" id="jump-button" type="button">
+              <span class="control-icon" aria-hidden="true">↑</span>
+              <span>跳跃</span>
+            </button>
+          </div>
+
+          <footer class="hints">
+            <span><kbd>Space</kbd> / <kbd>↑</kbd> 跳跃</span>
+            <span><kbd>↓</kbd> 下蹲</span>
+            <span><kbd>C</kbd> 切换角色</span>
+            <span>点击画面也可跳跃</span>
+          </footer>
+        </div>
+      </section>
+      <p class="credit">六位跑者 · 一条荒野</p>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>角色动作状态表</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        color: #2d2a28;
+        background: #eeece7;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 38px 22px 60px;
+        background:
+          radial-gradient(circle at 15% 10%, #fff, transparent 28%),
+          #eeece7;
+      }
+
+      header,
+      main {
+        width: min(1120px, 100%);
+        margin: 0 auto;
+      }
+
+      header {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(24px, 4vw, 38px);
+        letter-spacing: -0.04em;
+      }
+
+      p {
+        margin: 8px 0 0;
+        color: #77716a;
+        font-size: 13px;
+      }
+
+      a {
+        color: #4f77b5;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      main {
+        display: grid;
+        gap: 22px;
+      }
+
+      figure {
+        margin: 0;
+        overflow: hidden;
+        border: 1px solid #dedad2;
+        border-radius: 16px;
+        background: #fff;
+        box-shadow: 0 16px 40px rgba(50, 45, 38, 0.08);
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      @media (max-width: 620px) {
+        body {
+          padding: 20px 10px 40px;
+        }
+
+        header {
+          display: block;
+        }
+
+        header a {
+          display: inline-block;
+          margin-top: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>角色动作状态表</h1>
+        <p>直接基于原始角色立绘制作，包含跑步、起跳、腾空、下落、深蹲与失败六种状态。</p>
+      </div>
+      <a href="../../index.html">返回游戏 →</a>
+    </header>
+    <main>
+      <figure><img src="whale-actions.png" alt="deepseek 动作状态表" /></figure>
+      <figure><img src="moon-actions.png" alt="Kimi 动作状态表" /></figure>
+      <figure><img src="ward-actions.png" alt="文心一言 动作状态表" /></figure>
+      <figure><img src="flora-actions.png" alt="Claude 动作状态表" /></figure>
+      <figure><img src="gothic-actions.png" alt="Gork 动作状态表" /></figure>
+      <figure><img src="dragon-actions.png" alt="ChatGPT 动作状态表" /></figure>
+    </main>
+  </body>
+</html>
